@@ -1,0 +1,33 @@
+[build]
+  command = "pip install -r requirements-netlify.txt && python build_static.py"
+  publish = "dist"
+
+[[redirects]]
+  from = "/cek"
+  to = "/cek/"
+  status = 301
+
+[[redirects]]
+  from = "/hasil"
+  to = "/hasil/"
+  status = 301
+
+[[redirects]]
+  from = "/landasan"
+  to = "/landasan/"
+  status = 301
+
+[[redirects]]
+  from = "/edukasi"
+  to = "/edukasi/"
+  status = 301
+
+[[redirects]]
+  from = "/panduan"
+  to = "/panduan/"
+  status = 301
+
+[[redirects]]
+  from = "/tentang"
+  to = "/tentang/"
+  status = 301
